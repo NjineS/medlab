@@ -1,0 +1,6 @@
+dist/
+Paper-*/
+*.zip
+*.apk
+*.db
+*.sh
