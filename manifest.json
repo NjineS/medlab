@@ -59,6 +59,16 @@
         "p1_q9_sickle_solubility.jpeg",
         "q1_iron_deficiency_smear.jpeg"
       ]
+    },
+    {
+      "paperId": "day_001",
+      "paper": "Paper-one",
+      "order": 1,
+      "title": "Medical Laboratory Sciences Comprehensive I",
+      "questionCount": 50,
+      "archiveUrl": "https://github.com/NjineS/medlab/releases/download/day_001/day_001.zip",
+      "archiveSizeMb": 13.44
     }
-  ]
+  ],
+  "updatedAt": "2027-01-01T15:19:15Z"
 }
